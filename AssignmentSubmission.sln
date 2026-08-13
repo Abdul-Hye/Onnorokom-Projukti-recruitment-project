@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{7D3FEF24-FB82-4D2D-A9D1-AE5F5DBBE203}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssignmentApi", "backend\AssignmentApi\AssignmentApi.csproj", "{2B8278AE-B89C-4313-AEB1-70D4B7C517AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssignmentApi.Tests", "backend\AssignmentApi.Tests\AssignmentApi.Tests.csproj", "{FF006026-399E-4D28-8043-97CAB2F16475}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B8278AE-B89C-4313-AEB1-70D4B7C517AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B8278AE-B89C-4313-AEB1-70D4B7C517AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B8278AE-B89C-4313-AEB1-70D4B7C517AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B8278AE-B89C-4313-AEB1-70D4B7C517AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF006026-399E-4D28-8043-97CAB2F16475}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF006026-399E-4D28-8043-97CAB2F16475}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF006026-399E-4D28-8043-97CAB2F16475}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF006026-399E-4D28-8043-97CAB2F16475}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2B8278AE-B89C-4313-AEB1-70D4B7C517AB} = {7D3FEF24-FB82-4D2D-A9D1-AE5F5DBBE203}
+		{FF006026-399E-4D28-8043-97CAB2F16475} = {7D3FEF24-FB82-4D2D-A9D1-AE5F5DBBE203}
+	EndGlobalSection
+EndGlobal
