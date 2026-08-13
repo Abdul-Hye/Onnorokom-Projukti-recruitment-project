@@ -8,6 +8,7 @@ out/
 project.lock.json
 project.fragment.lock.json
 artifacts/
+*.csproj.user
 
 # Node
 node_modules/
@@ -40,6 +41,9 @@ next-env.d.ts
 *.sqlite
 *.sqlite3
 
+# Uploads
+uploads/
+
 # IDE
 .vscode/
 .idea/
@@ -51,5 +55,6 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 
-# Uploads
-uploads/
+# Test projects
+*.Tests/
+
