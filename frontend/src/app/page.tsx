@@ -169,7 +169,7 @@ export default function HomePage() {
           setTeachers(await fetchTeachers(tokenString));
           setTeacherAssignments(await fetchTeacherAssignments(tokenString));
           setEnrollments(await fetchEnrollments(tokenString));
-        } else if (role === 'Student') {
+        } else if (role === 'Teacher') {
           setMyCourses(await fetchMyCourses(tokenString));
         }
       } catch (err) {

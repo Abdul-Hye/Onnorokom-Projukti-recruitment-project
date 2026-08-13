@@ -162,3 +162,4 @@ D:\onnorokom projukti\backend\AssignmentApi\bin\Debug\net8.0\ExcelNumberFormat.d
 D:\onnorokom projukti\backend\AssignmentApi\bin\Debug\net8.0\RBush.dll
 D:\onnorokom projukti\backend\AssignmentApi\bin\Debug\net8.0\SixLabors.Fonts.dll
 D:\onnorokom projukti\backend\AssignmentApi\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\onnorokom projukti\backend\AssignmentApi\obj\Debug\net8.0\AssignmentApi.sourcelink.json

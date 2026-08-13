@@ -11,7 +11,6 @@ namespace AssignmentApi.Controllers
 {
     [ApiController]
     [Route("api/teacher-assignments")]
-    [Authorize(Roles = "Admin,Teacher")]
     public class TeacherAssignmentsController : ControllerBase
     {
         private readonly TeacherAssignmentService _teacherAssignmentService;
@@ -22,6 +21,7 @@ namespace AssignmentApi.Controllers
         }
 
         [HttpGet]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> GetTeacherAssignments()
         {
             var assignments = await _teacherAssignmentService.GetAllTeacherAssignmentsAsync();
@@ -29,6 +29,7 @@ namespace AssignmentApi.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> CreateTeacherAssignment([FromBody] TeacherAssignmentCreateRequest request)
         {
             try
@@ -51,6 +52,7 @@ namespace AssignmentApi.Controllers
         }
 
         [HttpDelete("{id}")]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> DeleteTeacherAssignment(Guid id)
         {
             var success = await _teacherAssignmentService.DeleteTeacherAssignmentAsync(id);
