@@ -2271,7 +2271,7 @@ export default function HomePage() {
                       <option value="">Select a student</option>
                       {users.filter(u => u.role === 'Student').map((student) => (
                         <option key={student.id} value={student.id}>
-                          {student.fullName} ({student.email})
+                          {student.numericId} - {student.fullName} ({student.email})
                         </option>
                       ))}
                     </select>
@@ -2309,7 +2309,8 @@ export default function HomePage() {
                     <thead>
                       <tr className="border-b">
                         <th className="px-4 py-2">Student ID</th>
-                        <th className="px-4 py-2">Classroom ID</th>
+                        <th className="px-4 py-2">Student Name</th>
+                        <th className="px-4 py-2">Classroom/Batch</th>
                         <th className="px-4 py-2">Enrolled At</th>
                         <th className="px-4 py-2">Actions</th>
                       </tr>
@@ -2317,8 +2318,9 @@ export default function HomePage() {
                     <tbody>
                       {enrollments.map((enrollment) => (
                         <tr key={enrollment.id} className="border-b">
-                          <td className="px-4 py-2">{enrollment.studentId}</td>
-                          <td className="px-4 py-2">{enrollment.classroomId}</td>
+                          <td className="px-4 py-2">{enrollment.studentNumericId}</td>
+                          <td className="px-4 py-2">{enrollment.studentFullName}</td>
+                          <td className="px-4 py-2">{enrollment.classroomName}</td>
                           <td className="px-4 py-2">{new Date(enrollment.enrolledAt).toLocaleDateString()}</td>
                           <td className="px-4 py-2">
                             <button

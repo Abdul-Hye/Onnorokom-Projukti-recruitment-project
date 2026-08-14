@@ -124,10 +124,11 @@ namespace AssignmentApi.Services
                 .Select(e => new
                 {
                     EnrollmentId = e.Id,
-                    e.StudentId,
+                    StudentId = e.StudentId,
+                    StudentNumericId = e.Student.NumericId,
                     StudentFullName = e.Student.FullName,
                     StudentEmail = e.Student.Email,
-                    e.ClassroomId,
+                    ClassroomId = e.ClassroomId,
                     ClassroomName = e.Classroom.Name,
                     e.EnrolledAt
                 })

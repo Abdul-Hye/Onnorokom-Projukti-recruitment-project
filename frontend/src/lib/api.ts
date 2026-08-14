@@ -188,9 +188,12 @@ export interface StudentCoursesResponse {
 export interface EnrollmentResponse {
   id: string;
   studentId: string;
+  studentNumericId: number;
+  studentFullName: string;
+  studentEmail: string;
   classroomId: string;
+  classroomName: string;
   enrolledAt: string;
-  isActive: boolean;
 }
 
 export interface EnrollmentCreateRequest {
